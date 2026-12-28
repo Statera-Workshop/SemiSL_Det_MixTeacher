@@ -1,0 +1,17 @@
+{
+ "name": "semidet_mixteacher",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "mAP50 not above the supervised-only reference",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.1802,
+ "chance": 0.313,
+ "first10_loss": 2.54205,
+ "last10_loss": 0.2648,
+ "gpu_h": 0.061,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 19:40",
+ "notes": "MixTeacher (Liu et al. 2023) reduced: mixed-scale teacher - heat-maps from the image at scale 1.0 and 0.75 (resized back) are combined by element-wise max before decoding (>= 0.5). Workshop: the student's multi-scale branch and promotion loss are omitted; 501 labelled / 4510 unlabelled / 2470 val frames; 6000 steps, evaluated with the EMA teacher; seed 777"
+}
